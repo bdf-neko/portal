@@ -224,7 +224,7 @@ window.portalConfig = {
     ],
     "categories_secondary": [
         [
-            "我就台",
+            "8964",
             "var(--color-1)",
             [
                 [
@@ -391,6 +391,10 @@ window.portalConfig = {
                 [
                     "讀冊",
                     "https://www.taaze.tw"
+                ],
+                [
+                    "駅本屋書店,
+                    "https://ekihonyabookstore.com/"
                 ],
                 [
                     "書寶",
