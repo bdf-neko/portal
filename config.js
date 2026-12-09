@@ -224,20 +224,28 @@ window.portalConfig = {
     ],
     "categories_secondary": [
         [
-            "繪畫",
+            "我就台",
             "var(--color-1)",
             [
                 [
-                    "pixiv",
-                    "https://www.pixiv.net"
+                    "台派店家",
+                    "https://team-taiwan.app/"
                 ],
                 [
-                    "DeviantArt",
-                    "https://www.deviantart.com"
+                    "台派 DaiPai",
+                    "https://www.daipai.tw/"
                 ],
                 [
-                    "ArtStation",
-                    "https://www.artstation.com"
+                    "黑熊學院",
+                    "https://kuma-academy.org/"
+                ],
+                [
+                    "窩窩商店",
+                    "https://shop.wuo-wuo.com/"
+                ],
+                [
+                    "民主進步黨",
+                    "https://www.dpp.org.tw/"
                 ]
             ]
         ],
