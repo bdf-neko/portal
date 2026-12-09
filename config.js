@@ -224,7 +224,7 @@ window.portalConfig = {
     ],
     "categories_secondary": [
         [
-            "8964",
+            "台派",
             "var(--color-1)",
             [
                 [
