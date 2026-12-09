@@ -242,6 +242,7 @@ window.portalConfig = {
                 [
                     "窩窩商店",
                     "https://shop.wuo-wuo.com/"
+                ],
                 [
                     "NOSEWAY迷人香",
                     "https://www.noseway.com.tw/"
