@@ -244,6 +244,10 @@ window.portalConfig = {
                     "https://shop.wuo-wuo.com/"
                 ],
                 [
+                    "NOSEWAY迷香人",
+                    "https://www.noseway.com.tw/"
+                ],
+                [
                     "民主進步黨",
                     "https://www.dpp.org.tw/"
                 ]
