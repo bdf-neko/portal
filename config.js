@@ -242,6 +242,9 @@ window.portalConfig = {
                 [
                     "窩窩商店",
                     "https://shop.wuo-wuo.com/"
+                [
+                    "NOSEWAY迷人香",
+                    "https://www.noseway.com.tw/"
                 ],
                 [
                     "民主進步黨",
@@ -391,6 +394,10 @@ window.portalConfig = {
                 [
                     "讀冊",
                     "https://www.taaze.tw"
+                ],
+                [
+                    "駅本屋書店",
+                    "https://ekihonyabookstore.com/"
                 ],
                 [
                     "書寶",
